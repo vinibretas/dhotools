@@ -4,6 +4,13 @@ A small reusable Python module and command-line helper for controlling a Rigol D
 
 The main purpose is not only automation. It is also meant to be a live reference file: when you forget how to query a measurement, enable channels, fetch waveform data, or distribute traces vertically, you can import this module and write a quick script without digging through the programming guide again.
 
+
+## Acknowledgments
+
+This project is inspired by and built using [`pydho800`](https://github.com/MasterJubei/pydho800), also available on [PyPI](https://pypi.org/project/pydho800/). `pydho800` provides a simple Python interface for controlling and querying Rigol DHOxxx oscilloscopes, including waveform retrieval support, and it saved this project from having to manually “Pythonize” every SCPI command from scratch. :contentReference[oaicite:0]{index=0}
+
+In practice, this module is not meant to replace `pydho800`; it builds around it. The goal is to add a personal, workflow-oriented layer for quick experiments, Rich-formatted terminal output, channel-aware helpers, common DHO804 setup routines, and direct SCPI access when lower-level control is useful.
+
 ---
 
 ## 1. Design goals
@@ -40,6 +47,8 @@ python3 -m pip install pyvisa-py
 For Ethernet use with the Rigol DHO804, you usually want the scope on the same network as your computer and reachable by IP.
 
 ---
+
+
 
 ## 3. Scope address configuration
 
